@@ -55,3 +55,6 @@ translation.log
 
 # Windows
 Thumbs.db
+
+# Codex CLI
+.codex/
